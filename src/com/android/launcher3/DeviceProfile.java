@@ -88,6 +88,9 @@ import java.util.function.Consumer;
 public class DeviceProfile {
 
     private static final float MIN_WIDGET_PADDING_DP = 6f;
+    // Space under the hotseat on phones with no navigation bar at all (hardware keys with the
+    // on-screen bar turned off): the grid's own bottom space is sized for a nav bar/gesture handle.
+    private static final float HOTSEAT_BOTTOM_SPACE_NO_NAVBAR_DP = 16f;
 
     private static final float MAX_ASPECT_RATIO_FOR_ALTERNATE_EDIT_STATE = 1.5f;
 
@@ -396,6 +399,12 @@ public class DeviceProfile {
                 }
                 hotseatBarBottomSpacePx = mInsets.bottom + minQsbMargin;
 
+            } else if (mInsets.bottom == 0 && !isTaskbarPresent
+                    && !mDeviceProperties.isTablet()) {
+                // No navigation bar (phones only report a zero bottom inset when the system has
+                // none): keep a small margin instead of an empty band the size of a nav bar.
+                hotseatBarBottomSpacePx = Math.min(hotseatBarBottomSpace,
+                        pxFromDp(HOTSEAT_BOTTOM_SPACE_NO_NAVBAR_DP, mMetrics));
             } else {
                 hotseatBarBottomSpacePx = hotseatBarBottomSpace;
             }

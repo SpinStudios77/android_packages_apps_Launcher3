@@ -189,8 +189,11 @@ public class WindowManagerProxy {
         boolean isLargeScreen = config.smallestScreenWidthDp > MIN_TABLET_WIDTH;
         boolean isGesture = isGestureNav(context);
         boolean isPortrait = config.screenHeightDp > config.screenWidthDp;
+        // Devices with hardware keys can turn the navigation bar off entirely; then there is
+        // nothing to reserve space for.
+        boolean hasNavBar = hasNavigationBar(context);
 
-        int bottomNav = isLargeScreen
+        int bottomNav = isLargeScreen || !hasNavBar
                 ? 0
                 : (isPortrait
                         ? getDimenByName(systemRes, NAVBAR_HEIGHT)
@@ -199,7 +202,7 @@ public class WindowManagerProxy {
                                 : 0));
         int leftNav = navInsets.left;
         int rightNav = navInsets.right;
-        if (!isLargeScreen && !isGesture && !isPortrait) {
+        if (!isLargeScreen && !isGesture && !isPortrait && hasNavBar) {
             // In 3-button landscape/seascape, Launcher should always have nav insets regardless if
             // it's initiated from fullscreen apps.
             int navBarWidth = getDimenByName(systemRes, NAVBAR_LANDSCAPE_LEFT_RIGHT_SIZE);
@@ -361,6 +364,12 @@ public class WindowManagerProxy {
         navbarWidthLandscape = isTabletOrGesture
                 ? 0
                 : getDimenByName(systemRes, NAVBAR_LANDSCAPE_LEFT_RIGHT_SIZE);
+        if (!isTablet && !hasNavigationBar(context)) {
+            // Hardware keys and no on-screen navigation bar: nothing to reserve.
+            navBarHeightPortrait = 0;
+            navBarHeightLandscape = 0;
+            navbarWidthLandscape = 0;
+        }
 
         List<WindowBounds> result = new ArrayList<>(4);
         Point tempSize = new Point();
@@ -403,6 +412,16 @@ public class WindowManagerProxy {
             result.add(new WindowBounds(bounds, insets, i));
         }
         return result;
+    }
+
+    /**
+     * Tells whether the system shows a navigation bar on the given context's display.
+     * @param context a context tied to the display to check.
+     * @return true by default; the system Launcher asks WindowManager instead, so devices with
+     *         hardware keys and the navigation bar turned off get no nav bar insets.
+     */
+    protected boolean hasNavigationBar(Context context) {
+        return true;
     }
 
     /**

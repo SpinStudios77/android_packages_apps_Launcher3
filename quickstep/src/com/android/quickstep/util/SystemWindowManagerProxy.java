@@ -20,10 +20,12 @@ import static android.view.Display.DEFAULT_DISPLAY;
 
 import android.content.Context;
 import android.graphics.Rect;
+import android.os.RemoteException;
 import android.util.ArrayMap;
 import android.view.DisplayCutout;
 import android.view.Surface;
 import android.view.WindowManager;
+import android.view.WindowManagerGlobal;
 import android.view.WindowMetrics;
 import android.window.DesktopExperienceFlags;
 
@@ -63,6 +65,22 @@ public class SystemWindowManagerProxy extends WindowManagerProxy {
         mDesktopVisibilityController = desktopVisibilityController;
         mSystemUiProxy = systemUiProxy;
         mDesktopState = desktopState;
+    }
+
+    /**
+     * Asks WindowManager whether the context's display has a navigation bar (false on devices
+     * with hardware keys while the on-screen navigation bar is turned off).
+     * @param context a context tied to the display to check.
+     * @return true if the display has a navigation bar, or if WindowManager can't be reached.
+     */
+    @Override
+    protected boolean hasNavigationBar(Context context) {
+        try {
+            return WindowManagerGlobal.getWindowManagerService()
+                    .hasNavigationBar(context.getDisplayId());
+        } catch (RemoteException | RuntimeException e) {
+            return true;
+        }
     }
 
     @Override
