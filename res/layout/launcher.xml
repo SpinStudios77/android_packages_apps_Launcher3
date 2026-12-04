@@ -54,6 +54,7 @@
          we go into AllApps -->
         <LinearLayout
             android:id="@+id/page_indicator_container"
+            launcher:layout_ignoreInsets="true"
             android:layout_width="match_parent"
             android:layout_height="@dimen/workspace_page_indicator_height"
             android:layout_gravity="bottom|center_horizontal"
