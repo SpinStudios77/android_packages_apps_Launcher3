@@ -15,4 +15,6 @@
 -->
 <resources>
     <string name="settings_lock_layout_title">පිරිසැලසුම අගුළුලන්න</string>
+    <string name="wallpaper_motion_title">බිතුපත් චලනය</string>
+    <string name="wallpaper_motion_summary">පිටු සමඟ බිතුපත අනුචලනය කර යෙදුම් ලාච්චුව හෝ ඉක්මන් සැකසීම් විවෘත කරන විට එය කුඩා කරන්න</string>
 </resources>

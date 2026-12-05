@@ -19,4 +19,6 @@
     <string name="trust_apps_no_lock_error">請設定安全鎖定畫面以限制應用程式存取</string>
     <string name="trust_apps_info_hidden">已隱藏的應用程式及其小工具會從應用程式清單隱藏</string>
     <string name="pref_suggestions_title">建議</string>
+    <string name="wallpaper_motion_title">桌布動態效果</string>
+    <string name="wallpaper_motion_summary">桌布隨頁面捲動，並在開啟應用程式抽屜或快速設定時縮小</string>
 </resources>

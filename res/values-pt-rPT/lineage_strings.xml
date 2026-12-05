@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Retângulo afunilado</string>
     <string name="teardrop_shape_title">Lágrima</string>
     <string name="rounded_rect_shape_title">Retângulo arredondado</string>
+    <string name="wallpaper_motion_title">Movimento da imagem de fundo</string>
+    <string name="wallpaper_motion_summary">Deslocar a imagem de fundo com as páginas e afastá-la ao abrir a gaveta de apps ou as definições rápidas</string>
 </resources>

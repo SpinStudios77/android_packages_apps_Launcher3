@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Przycięty kwadrat</string>
     <string name="teardrop_shape_title">Łza</string>
     <string name="rounded_rect_shape_title">Zaokrąglony kwadrat</string>
+    <string name="wallpaper_motion_title">Ruch tapety</string>
+    <string name="wallpaper_motion_summary">Przewijaj tapetę razem ze stronami i oddalaj ją przy otwieraniu szuflady aplikacji lub szybkich ustawień</string>
 </resources>

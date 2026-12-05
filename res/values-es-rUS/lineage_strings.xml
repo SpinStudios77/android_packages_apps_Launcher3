@@ -30,4 +30,6 @@
     <string name="trust_apps_help">Ayuda</string>
     <string name="trust_apps_info_hidden">Las aplicaciones ocultas y sus widgets se ocultan del cajón</string>
     <string name="trust_apps_info_protected">Las aplicaciones protegidas requieren que la autenticación se abra desde el lanzador</string>
+    <string name="wallpaper_motion_title">Movimiento del fondo de pantalla</string>
+    <string name="wallpaper_motion_summary">Desplazar el fondo de pantalla con las páginas y alejarlo al abrir el panel de apps o la configuración rápida</string>
 </resources>

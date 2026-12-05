@@ -37,4 +37,6 @@
     <string name="trust_apps_info_protected">Korunan uygulamaların başlatıcıdan açılması için kimlik doğrulama gerekir</string>
     <string name="pref_suggestions_title">Öneriler</string>
     <string name="pref_suggestions_summary">Uygulama çekmecesi ve ana ekran önerileri için</string>
+    <string name="wallpaper_motion_title">Duvar kağıdı hareketi</string>
+    <string name="wallpaper_motion_summary">Duvar kağıdını sayfalarla birlikte kaydır ve uygulama çekmecesi veya hızlı ayarlar açılırken uzaklaştır</string>
 </resources>

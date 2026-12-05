@@ -30,4 +30,6 @@
     <string name="trust_apps_help">Laguntza</string>
     <string name="trust_apps_info_hidden">Ezkutatutako aplikazioak eta bere trepetak ez dira tiraderan ikusten</string>
     <string name="trust_apps_info_protected">Babestutako aplikazioek autentifikazioa eskatzen dute abiarazletik irekitzeko</string>
+    <string name="wallpaper_motion_title">Horma-paperaren mugimendua</string>
+    <string name="wallpaper_motion_summary">Korritu horma-papera orriekin batera eta txikitu aplikazioen tiradera edo ezarpen bizkorrak irekitzean</string>
 </resources>

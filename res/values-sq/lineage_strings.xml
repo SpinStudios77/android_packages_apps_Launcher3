@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Drejtkëndësh i ngushtuar</string>
     <string name="teardrop_shape_title">Pikë loti</string>
     <string name="rounded_rect_shape_title">Drejtkëndësh i rrumbullakosur</string>
+    <string name="wallpaper_motion_title">Lëvizja e sfondit</string>
+    <string name="wallpaper_motion_summary">Lëviz sfondin me faqet dhe zvogëloje kur hap sirtarin e aplikacioneve ose cilësimet e shpejta</string>
 </resources>

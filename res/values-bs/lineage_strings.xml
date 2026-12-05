@@ -16,4 +16,6 @@
 <resources>
     <string name="trust_apps_loading">Učitavanje\u2026</string>
     <string name="trust_apps_help">Pomoć</string>
+    <string name="wallpaper_motion_title">Pokretanje pozadine</string>
+    <string name="wallpaper_motion_summary">Pomiči pozadinu sa stranicama i umanji je pri otvaranju ladice aplikacija ili brzih postavki</string>
 </resources>

@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Dronuilleogach barrchaolaithe</string>
     <string name="teardrop_shape_title">Deora</string>
     <string name="rounded_rect_shape_title">Dronuilleog chothrom</string>
+    <string name="wallpaper_motion_title">Gluaiseacht an chúlbhrait</string>
+    <string name="wallpaper_motion_summary">Scrollaigh an cúlbhrat leis na leathanaigh agus súmáil amach é nuair a osclaítear tarraiceán na n-aipeanna nó na socruithe tapa</string>
 </resources>

@@ -19,4 +19,6 @@
     <string name="settings_edit_widgets_error">Nije moguće dodavati widgete na početni zaslon</string>
     <string name="desktop_show_labels">Prikaži oznake ikona na radnoj površini</string>
     <string name="drawer_show_labels">Prikaži oznake ikona u ladici</string>
+    <string name="wallpaper_motion_title">Pomicanje pozadine</string>
+    <string name="wallpaper_motion_summary">Pomiči pozadinu sa stranicama i smanji je pri otvaranju ladice aplikacija ili brzih postavki</string>
 </resources>

@@ -37,4 +37,6 @@
     <string name="trust_apps_info_protected">보호된 앱을 실행기에서 열려면 인증이 필요합니다.</string>
     <string name="pref_suggestions_title">제안</string>
     <string name="pref_suggestions_summary">앱 서랍 및 홈 화면 제안</string>
+    <string name="wallpaper_motion_title">배경화면 움직임</string>
+    <string name="wallpaper_motion_summary">페이지와 함께 배경화면을 스크롤하고 앱 서랍이나 빠른 설정을 열 때 축소합니다</string>
 </resources>

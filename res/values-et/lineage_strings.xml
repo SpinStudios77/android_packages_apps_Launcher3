@@ -30,4 +30,6 @@
     <string name="trust_apps_help">Abi</string>
     <string name="trust_apps_info_hidden">Peidetud rakendused ja nende vidinad on sahtlist peidetud</string>
     <string name="trust_apps_info_protected">Kaitstud rakendused vajavad käivitajast avamiseks autentimist</string>
+    <string name="wallpaper_motion_title">Taustapildi liikumine</string>
+    <string name="wallpaper_motion_summary">Keri taustapilti koos lehtedega ja vähenda seda rakenduste sahtli või kiirseadete avamisel</string>
 </resources>

@@ -44,6 +44,7 @@ public class WallpaperOffsetInterpolator {
     private boolean mWallpaperIsLiveWallpaper;
 
     private boolean mLockedToDefaultPage;
+    private final Runnable mSyncWithScroll = this::syncWithScroll;
     private int mNumScreens;
 
     public WallpaperOffsetInterpolator(Workspace<?> workspace) {
@@ -73,6 +74,13 @@ public class WallpaperOffsetInterpolator {
      */
     private void wallpaperOffsetForScroll(int scroll, int numScrollableScreens, final int[] out) {
         out[1] = 1;
+
+        // Wallpaper motion off: keep the wallpaper centred, whatever page is shown.
+        if (!WallpaperMotion.isEnabled(mContext)) {
+            out[0] = 1;
+            out[1] = 2;
+            return;
+        }
 
         // To match the default wallpaper behavior in the system, we default to either the left
         // or right edge on initialization
@@ -202,6 +210,12 @@ public class WallpaperOffsetInterpolator {
 
     public void setWindowToken(IBinder token) {
         mWindowToken = token;
+        // Re-apply the offset at once when the wallpaper motion switch changes.
+        if (token != null) {
+            WallpaperMotion.addListener(mSyncWithScroll);
+        } else {
+            WallpaperMotion.removeListener(mSyncWithScroll);
+        }
         if (mWindowToken == null && mRegistered) {
             mWallpaperChangeReceiver.close();
             mRegistered = false;

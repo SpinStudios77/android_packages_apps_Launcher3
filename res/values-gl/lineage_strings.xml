@@ -31,4 +31,6 @@
     <string name="trust_apps_help">Axuda</string>
     <string name="trust_apps_info_hidden">As aplicacións ocultas e os seus widgets están ocultos na gabeta</string>
     <string name="trust_apps_info_protected">Requírese autenticación para abrir as aplicacións protexidas dende o lanzador</string>
+    <string name="wallpaper_motion_title">Movemento do fondo de pantalla</string>
+    <string name="wallpaper_motion_summary">Desprazar o fondo de pantalla coas páxinas e afastalo ao abrir o caixón de aplicacións ou a configuración rápida</string>
 </resources>

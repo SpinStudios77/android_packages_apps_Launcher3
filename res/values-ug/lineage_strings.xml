@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">كونۇسسىمان تىك تۆت بۇلۇڭ</string>
     <string name="teardrop_shape_title">كۆز يېشى</string>
     <string name="rounded_rect_shape_title">يۇمىلاق بۇلۇڭلۇق تىك تۆت بۇلۇڭ</string>
+    <string name="wallpaper_motion_title">تام قەغىزى ھەرىكىتى</string>
+    <string name="wallpaper_motion_summary">تام قەغىزىنى بەتلەر بىلەن بىللە سىيرىلدۇرۇش ۋە ئەپ تارتمىسى ياكى تېز تەڭشەكلەر ئېچىلغاندا كىچىكلىتىش</string>
 </resources>

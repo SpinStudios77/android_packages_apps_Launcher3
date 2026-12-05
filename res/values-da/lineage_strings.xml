@@ -30,4 +30,6 @@
     <string name="trust_apps_info_protected">Beskyttede apps kræver godkendelse, for at blive åbnet fra starteren</string>
     <string name="pref_suggestions_title">Forslag</string>
     <string name="pref_suggestions_summary">For til app-skuffe &amp; startskærms forslag</string>
+    <string name="wallpaper_motion_title">Bevægelse af baggrund</string>
+    <string name="wallpaper_motion_summary">Rul baggrunden med siderne, og zoom ud, når appskuffen eller kvikindstillinger åbnes</string>
 </resources>

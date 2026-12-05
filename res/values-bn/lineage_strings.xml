@@ -17,4 +17,6 @@
     <string name="settings_lock_layout_title">লেআউট লক করো</string>
     <string name="title_show_google_app">গুগল অ্যাপ প্রদর্শিত হবে</string>
     <string name="msg_minus_one_on_left">যখন আপনি মূল হোম স্ক্রিন থেকে ডানে সোয়াইপ করেন</string>
+    <string name="wallpaper_motion_title">ওয়ালপেপারের গতি</string>
+    <string name="wallpaper_motion_summary">পৃষ্ঠার সাথে ওয়ালপেপার স্ক্রল করুন এবং অ্যাপ ড্রয়ার বা দ্রুত সেটিংস খোলার সময় এটি জুম আউট করুন</string>
 </resources>

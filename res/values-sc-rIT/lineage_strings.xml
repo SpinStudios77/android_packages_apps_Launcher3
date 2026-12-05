@@ -37,4 +37,6 @@
     <string name="trust_apps_info_protected">Is aplicatziones amparadas ant a rechèdere autenticatzione in antis de èssere abertas dae s\'aviadore</string>
     <string name="pref_suggestions_title">Cussìgios</string>
     <string name="pref_suggestions_summary">Pro otènnere is cussìgios de su calàsciu de aplicatziones e de s\'ischermu printzipale</string>
+    <string name="wallpaper_motion_title">Movimentu de s\'isfundu</string>
+    <string name="wallpaper_motion_summary">Faghe iscùrrere s\'isfundu cun is pàginas e allargalu cando aberis su calasciu de is aplicatziones o is impostatziones ràpidas</string>
 </resources>

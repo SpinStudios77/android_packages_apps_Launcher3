@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">لاکێشەی باریکبووەوە[cite: 13]</string>
     <string name="teardrop_shape_title">دڵۆپە[cite: 13]</string>
     <string name="rounded_rect_shape_title">لاکێشەی لێوارخڕ[cite: 13]</string>
+    <string name="wallpaper_motion_title">جوڵەی وێنەی پشتەوە</string>
+    <string name="wallpaper_motion_summary">وێنەی پشتەوە لەگەڵ پەڕەکان بجوڵێنە و لە کاتی کردنەوەی چەکمەجەی بەرنامەکان یان ڕێکخستنە خێراکان بچووکی بکەرەوە</string>
 </resources>

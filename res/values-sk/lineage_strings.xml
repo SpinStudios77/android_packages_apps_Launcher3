@@ -30,4 +30,6 @@
     <string name="trust_apps_help">Pomocník</string>
     <string name="trust_apps_info_hidden">Skryté aplikácie a ich widgety se nezobrazujú v zozname aplikácií</string>
     <string name="trust_apps_info_protected">Chránené aplikácie vyžadujú pre otvorenie zo spúšťača overenie</string>
+    <string name="wallpaper_motion_title">Pohyb tapety</string>
+    <string name="wallpaper_motion_summary">Posúvať tapetu so stránkami a oddialiť ju pri otvorení panela aplikácií alebo rýchlych nastavení</string>
 </resources>

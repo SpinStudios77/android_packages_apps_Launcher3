@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Daralan düzbucaqlı</string>
     <string name="teardrop_shape_title">Damla</string>
     <string name="rounded_rect_shape_title">Yumru künclü düzbucaqlı</string>
+    <string name="wallpaper_motion_title">Divar kağızı hərəkəti</string>
+    <string name="wallpaper_motion_summary">Divar kağızını səhifələrlə birlikdə sürüşdür və tətbiq siyirməsi və ya sürətli ayarlar açılanda onu kiçilt</string>
 </resources>

@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Smalnande rektangel</string>
     <string name="teardrop_shape_title">Tåredrope</string>
     <string name="rounded_rect_shape_title">Avrunda rektangel</string>
+    <string name="wallpaper_motion_title">Rørsle i bakgrunnsbiletet</string>
+    <string name="wallpaper_motion_summary">Rull bakgrunnsbiletet med sidene og zoom ut når appskuffa eller hurtiginnstillingane blir opna</string>
 </resources>

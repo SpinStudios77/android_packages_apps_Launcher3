@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Retângulo cônico</string>
     <string name="teardrop_shape_title">Lágrima</string>
     <string name="rounded_rect_shape_title">Retângulo arredondado</string>
+    <string name="wallpaper_motion_title">Movimento do plano de fundo</string>
+    <string name="wallpaper_motion_summary">Rolar o plano de fundo com as páginas e afastá-lo ao abrir a gaveta de apps ou as configurações rápidas</string>
 </resources>

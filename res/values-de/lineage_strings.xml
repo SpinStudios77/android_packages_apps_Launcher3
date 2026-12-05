@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Trapez</string>
     <string name="teardrop_shape_title">Tropfen</string>
     <string name="rounded_rect_shape_title">Abgerundetes Rechteck</string>
+    <string name="wallpaper_motion_title">Hintergrundbewegung</string>
+    <string name="wallpaper_motion_summary">Hintergrund mit den Seiten scrollen und beim Öffnen der App-Übersicht oder der Schnelleinstellungen verkleinern</string>
 </resources>

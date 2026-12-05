@@ -37,4 +37,6 @@
     <string name="trust_apps_info_protected">Защитените приложения изискват парола, за да бъдат отворени от главното меню</string>
     <string name="pref_suggestions_title">Предложения</string>
     <string name="pref_suggestions_summary">За всички приложения и предложения на началния екран</string>
+    <string name="wallpaper_motion_title">Движение на тапета</string>
+    <string name="wallpaper_motion_summary">Превъртане на тапета със страниците и отдалечаването му при отваряне на чекмеджето с приложения или бързите настройки</string>
 </resources>

@@ -31,4 +31,6 @@
     <string name="trust_apps_help">Cobhair</string>
     <string name="trust_apps_info_hidden">Tha aplacaidean falaichte ’s na widgets aca ’gam falach on drathair</string>
     <string name="trust_apps_info_protected">Iarraidh aplacaidean dìonta dearbhadh mus dèid am fosgladh on lòinsear</string>
+    <string name="wallpaper_motion_title">Gluasad a’ phàipeir-bhalla</string>
+    <string name="wallpaper_motion_summary">Sgrolaich am pàipear-balla leis na duilleagan agus sùm a-mach e nuair a dh’fhosglas tu drathair nan aplacaidean no na roghainnean luatha</string>
 </resources>

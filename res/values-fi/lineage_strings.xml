@@ -31,4 +31,6 @@
     <string name="trust_apps_help">Ohje</string>
     <string name="trust_apps_info_hidden">Piilotetut sovellukset ja niiden widgetit piilotetaan valikosta</string>
     <string name="trust_apps_info_protected">Suojatut sovellukset tarvitsevat todennuksen jotta ne voidaan avata</string>
+    <string name="wallpaper_motion_title">Taustakuvan liike</string>
+    <string name="wallpaper_motion_summary">Vieritä taustakuvaa sivujen mukana ja loitonna sitä, kun sovelluslaatikko tai pika-asetukset avataan</string>
 </resources>

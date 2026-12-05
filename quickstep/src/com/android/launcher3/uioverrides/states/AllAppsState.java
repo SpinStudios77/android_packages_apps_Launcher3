@@ -22,6 +22,7 @@ import android.content.Context;
 import android.graphics.Color;
 
 import com.android.internal.jank.Cuj;
+import com.android.launcher3.util.WallpaperMotion;
 import com.android.launcher3.DeviceProfile;
 import com.android.launcher3.Flags;
 import com.android.launcher3.Launcher;
@@ -114,9 +115,9 @@ public class AllAppsState extends LauncherState {
 
     @Override
     public ScaleAndTranslation getWorkspaceScaleAndTranslation(Launcher launcher) {
-        return new ScaleAndTranslation(
-                launcher.getDeviceProfile().mWorkspaceProfile.getWorkspaceContentScale(), NO_OFFSET,
-                NO_OFFSET);
+        float scale = WallpaperMotion.isEnabled(launcher)
+                ? launcher.getDeviceProfile().mWorkspaceProfile.getWorkspaceContentScale() : 1f;
+        return new ScaleAndTranslation(scale, NO_OFFSET, NO_OFFSET);
     }
 
     @Override

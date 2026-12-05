@@ -30,4 +30,6 @@
     <string name="trust_apps_help">วิธีใช้</string>
     <string name="trust_apps_info_hidden">แอปที่ถูกซ่อนและ widget ของแอพนั้นถูกซ่อนจากตัวเลือกแอป</string>
     <string name="trust_apps_info_protected">แอปที่ได้รับการป้องกัน จะต้องได้รับการยืนยันเพื่อที่จะเปิดจากตัว launcher</string>
+    <string name="wallpaper_motion_title">การเคลื่อนไหวของวอลเปเปอร์</string>
+    <string name="wallpaper_motion_summary">เลื่อนวอลเปเปอร์ไปพร้อมกับหน้าต่างๆ และย่อเมื่อเปิดลิ้นชักแอปหรือการตั้งค่าด่วน</string>
 </resources>

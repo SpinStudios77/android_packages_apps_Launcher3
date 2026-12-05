@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Rectángulo cónico</string>
     <string name="teardrop_shape_title">Gota</string>
     <string name="rounded_rect_shape_title">Rectángulo redondeado</string>
+    <string name="wallpaper_motion_title">Movimiento del fondo de pantalla</string>
+    <string name="wallpaper_motion_summary">Desplazar el fondo de pantalla con las páginas y alejarlo al abrir el cajón de aplicaciones o los ajustes rápidos</string>
 </resources>

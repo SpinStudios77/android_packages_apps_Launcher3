@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Rectangle afilat</string>
     <string name="teardrop_shape_title">Llàgrima</string>
     <string name="rounded_rect_shape_title">Rectangle arrodonit</string>
+    <string name="wallpaper_motion_title">Moviment del fons de pantalla</string>
+    <string name="wallpaper_motion_summary">Desplaça el fons de pantalla amb les pàgines i redueix-lo en obrir el calaix d\'aplicacions o la configuració ràpida</string>
 </resources>

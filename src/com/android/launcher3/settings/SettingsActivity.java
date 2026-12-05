@@ -46,6 +46,7 @@ import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentActivity;
 import androidx.fragment.app.FragmentManager;
+import androidx.preference.TwoStatePreference;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceFragmentCompat.OnPreferenceStartFragmentCallback;
@@ -65,6 +66,7 @@ import com.android.launcher3.lineage.trust.TrustAppsActivity;
 import com.android.launcher3.states.RotationHelper;
 import com.android.launcher3.util.DisplayController;
 import com.android.launcher3.util.SettingsCache;
+import com.android.launcher3.util.WallpaperMotion;
 import com.android.settingslib.widget.SettingsBasePreferenceFragment;
 import com.android.settingslib.widget.SettingsThemeHelper;
 
@@ -96,6 +98,7 @@ public class SettingsActivity extends FragmentActivity
     public static final String KEY_TRUST_APPS = "pref_trust_apps";
 
     private static final String KEY_SUGGESTIONS = "pref_suggestions";
+    private static final String KEY_WALLPAPER_MOTION = "pref_wallpaper_motion";
     private static final String SUGGESTIONS_PACKAGE = "com.google.android.as";
 
     @Override
@@ -376,6 +379,14 @@ public class SettingsActivity extends FragmentActivity
                 case KEY_SUGGESTIONS:
                     return launcherApps != null &&
                             launcherApps.isPackageEnabled(SUGGESTIONS_PACKAGE, myUserHandle());
+                case KEY_WALLPAPER_MOTION:
+                    ((TwoStatePreference) preference).setChecked(
+                            WallpaperMotion.isEnabled(getContext()));
+                    preference.setOnPreferenceChangeListener((p, value) -> {
+                        WallpaperMotion.setEnabled(getContext(), (Boolean) value);
+                        return true;
+                    });
+                    return true;
             }
             return true;
         }

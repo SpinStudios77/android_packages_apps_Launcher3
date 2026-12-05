@@ -37,4 +37,6 @@
     <string name="trust_apps_info_protected">Les aplicaciones protexíes riquen l\'autenticación p\'abriles dende\'l llanzador</string>
     <string name="pref_suggestions_title">Suxerencies</string>
     <string name="pref_suggestions_summary">Pa consiguir suxerencies nel caxón d\'aplicaciones y na pantalla d\'aniciu</string>
+    <string name="wallpaper_motion_title">Movimientu del fondu de pantalla</string>
+    <string name="wallpaper_motion_summary">Desplaza\'l fondu de pantalla coles páxines y amenórgalu al abrir el caxón d\'aplicaciones o los axustes rápidos</string>
 </resources>

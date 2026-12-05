@@ -20,4 +20,6 @@
     <string name="title_show_google_app">Прикажи Google апликацију</string>
     <string name="desktop_show_labels">Прикажи ознаке иконица на радној површини</string>
     <string name="drawer_show_labels">Прикажи ознаке иконица у фиоци</string>
+    <string name="wallpaper_motion_title">Покретање позадине</string>
+    <string name="wallpaper_motion_summary">Помера позадину са страницама и умањује је при отварању фиоке апликација или брзих подешавања</string>
 </resources>

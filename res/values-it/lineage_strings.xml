@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Quadrato senza angoli</string>
     <string name="teardrop_shape_title">Goccia</string>
     <string name="rounded_rect_shape_title">Quadrato arrotondato</string>
+    <string name="wallpaper_motion_title">Movimento dello sfondo</string>
+    <string name="wallpaper_motion_summary">Scorri lo sfondo con le pagine e rimpiccioliscilo all\'apertura del cassetto delle app o delle impostazioni rapide</string>
 </resources>

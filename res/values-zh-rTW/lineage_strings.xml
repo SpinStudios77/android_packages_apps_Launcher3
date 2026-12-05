@@ -37,4 +37,6 @@
     <string name="trust_apps_info_protected">受保護的應用程式需要從啟動器開啟身份驗證</string>
     <string name="pref_suggestions_title">建議</string>
     <string name="pref_suggestions_summary">適用於應用程式導覽匣和主畫面的建議</string>
+    <string name="wallpaper_motion_title">桌布動態效果</string>
+    <string name="wallpaper_motion_summary">桌布隨頁面捲動，並在開啟應用程式匣或快速設定時縮小</string>
 </resources>

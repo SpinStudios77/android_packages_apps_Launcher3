@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">八边形</string>
     <string name="teardrop_shape_title">泪珠形</string>
     <string name="rounded_rect_shape_title">圆角矩形</string>
+    <string name="wallpaper_motion_title">壁纸动效</string>
+    <string name="wallpaper_motion_summary">壁纸随页面滚动，并在打开应用抽屉或快捷设置时缩小</string>
 </resources>

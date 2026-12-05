@@ -23,4 +23,6 @@
     <string name="trust_apps_auth_manager">Розблокуйте, щоб керувати схованими й захищеними застосунками</string>
     <string name="trust_apps_info_hidden">Схованих застосунків і віджетів не видно в меню</string>
     <string name="trust_apps_info_protected">Захищені застосунки запитують пароль при запуску</string>
+    <string name="wallpaper_motion_title">Рух шпалер</string>
+    <string name="wallpaper_motion_summary">Прокручувати шпалери разом зі сторінками та віддаляти їх під час відкриття панелі додатків або швидких налаштувань</string>
 </resources>

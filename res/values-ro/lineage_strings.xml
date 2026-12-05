@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Dreptunghi conic</string>
     <string name="teardrop_shape_title">Lacrimă</string>
     <string name="rounded_rect_shape_title">Dreptunghi rotund</string>
+    <string name="wallpaper_motion_title">Mișcarea imaginii de fundal</string>
+    <string name="wallpaper_motion_summary">Derulează imaginea de fundal odată cu paginile și micșoreaz-o la deschiderea sertarului de aplicații sau a setărilor rapide</string>
 </resources>

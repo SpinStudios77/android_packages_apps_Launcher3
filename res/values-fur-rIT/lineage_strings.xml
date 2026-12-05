@@ -37,4 +37,6 @@
     <string name="trust_apps_info_protected">Lis aplicazions protetis a domandin la autenticazion par jessi viertis dal inviadôr</string>
     <string name="pref_suggestions_title">Sugjeriments</string>
     <string name="pref_suggestions_summary">Par visualizâ sugjeriments tal scansel e te schermade di inizi</string>
+    <string name="wallpaper_motion_title">Moviment dal fonts</string>
+    <string name="wallpaper_motion_summary">Scori il fonts cun lis pagjinis e slontanilu cuant che si vierç il cassetin des aplicazions o lis impostazions rapidis</string>
 </resources>

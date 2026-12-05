@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Rectangle effilé</string>
     <string name="teardrop_shape_title">Goutte</string>
     <string name="rounded_rect_shape_title">Rectangle arrondi</string>
+    <string name="wallpaper_motion_title">Mouvement du fond d\'écran</string>
+    <string name="wallpaper_motion_summary">Faire défiler le fond d\'écran avec les pages et le reculer à l\'ouverture du tiroir d\'applications ou des réglages rapides</string>
 </resources>

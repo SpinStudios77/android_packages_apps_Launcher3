@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Конический прямоугольник</string>
     <string name="teardrop_shape_title">Каплевидная форма</string>
     <string name="rounded_rect_shape_title">Скругленный прямоугольник</string>
+    <string name="wallpaper_motion_title">Движение обоев</string>
+    <string name="wallpaper_motion_summary">Прокручивать обои вместе со страницами и отдалять их при открытии списка приложений или быстрых настроек</string>
 </resources>

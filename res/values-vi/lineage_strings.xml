@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Hình chữ nhật vát</string>
     <string name="teardrop_shape_title">Giọt nước</string>
     <string name="rounded_rect_shape_title">Hình chữ nhật bo tròn</string>
+    <string name="wallpaper_motion_title">Chuyển động hình nền</string>
+    <string name="wallpaper_motion_summary">Cuộn hình nền theo các trang và thu nhỏ khi mở ngăn ứng dụng hoặc cài đặt nhanh</string>
 </resources>

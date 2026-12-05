@@ -37,4 +37,6 @@
     <string name="trust_apps_info_protected">Chráněné aplikace vyžadují pro spuštění ze spouštěče ověření</string>
     <string name="pref_suggestions_title">Doporučení</string>
     <string name="pref_suggestions_summary">Pro seznam aplikací a doporučení na domovské obrazovce</string>
+    <string name="wallpaper_motion_title">Pohyb tapety</string>
+    <string name="wallpaper_motion_summary">Posouvat tapetu se stránkami a oddálit ji při otevření panelu aplikací nebo rychlého nastavení</string>
 </resources>

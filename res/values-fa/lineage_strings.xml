@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">راست مخروطی</string>
     <string name="teardrop_shape_title">قطره اشک</string>
     <string name="rounded_rect_shape_title">مستطیل گرد</string>
+    <string name="wallpaper_motion_title">حرکت کاغذدیواری</string>
+    <string name="wallpaper_motion_summary">پیمایش کاغذدیواری همراه با صفحه‌ها و کوچک‌نمایی آن هنگام باز کردن کشوی برنامه‌ها یا تنظیمات سریع</string>
 </resources>

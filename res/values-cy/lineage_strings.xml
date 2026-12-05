@@ -37,4 +37,6 @@
     <string name="trust_apps_info_protected">Mae ar apiau wedi\'u gwarchod angen dilysiad er mwyn eu hagor o\'r lansiwr</string>
     <string name="pref_suggestions_title">Awgrymiadau</string>
     <string name="pref_suggestions_summary">Ar gyfer drôr apiau ac awgrymiadau sgrin gartref</string>
+    <string name="wallpaper_motion_title">Symudiad papur wal</string>
+    <string name="wallpaper_motion_summary">Sgrolio\'r papur wal gyda\'r tudalennau a\'i chwyddo allan wrth agor y drôr apiau neu\'r gosodiadau cyflym</string>
 </resources>

@@ -30,4 +30,6 @@
     <string name="trust_apps_help">Help</string>
     <string name="trust_apps_info_hidden">Ferstoppe apps en harren widgets wurde net toand yn it app-oersjoch</string>
     <string name="trust_apps_info_protected">Beskerme apps fereaskje autentikaasje om te starten fan de launcher út</string>
+    <string name="wallpaper_motion_title">Eftergrûnbeweging</string>
+    <string name="wallpaper_motion_summary">De eftergrûn mei de siden meirôlje en útzoome by it iepenjen fan de applaad of de flugge ynstellingen</string>
 </resources>

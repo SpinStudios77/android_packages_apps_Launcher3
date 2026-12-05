@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Κωνικό ορθογώνιο</string>
     <string name="teardrop_shape_title">Δάκρυ</string>
     <string name="rounded_rect_shape_title">Στρογγυλεμένο ορθογώνιο</string>
+    <string name="wallpaper_motion_title">Κίνηση ταπετσαρίας</string>
+    <string name="wallpaper_motion_summary">Κύλιση της ταπετσαρίας με τις σελίδες και σμίκρυνσή της κατά το άνοιγμα του συρταριού εφαρμογών ή των γρήγορων ρυθμίσεων</string>
 </resources>

@@ -73,4 +73,8 @@
     <string name="tapered_rect_shape_title">Tapered rect</string>
     <string name="teardrop_shape_title">Teardrop</string>
     <string name="rounded_rect_shape_title">Rounded rect</string>
+
+    <!-- Home settings: wallpaper motion switch -->
+    <string name="wallpaper_motion_title">Wallpaper motion</string>
+    <string name="wallpaper_motion_summary">Scroll the wallpaper with the pages and zoom it out when opening the app drawer or quick settings</string>
 </resources>

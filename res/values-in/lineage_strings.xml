@@ -42,4 +42,6 @@
     <string name="tapered_rect_shape_title">Persegi panjang meruncing</string>
     <string name="teardrop_shape_title">Tetesan air</string>
     <string name="rounded_rect_shape_title">Persegi panjang membulat</string>
+    <string name="wallpaper_motion_title">Gerakan wallpaper</string>
+    <string name="wallpaper_motion_summary">Gulir wallpaper bersama halaman dan perkecil saat membuka panel aplikasi atau setelan cepat</string>
 </resources>

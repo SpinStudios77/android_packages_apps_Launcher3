@@ -30,4 +30,6 @@
     <string name="trust_apps_help">ಸಹಾಯ</string>
     <string name="trust_apps_info_hidden">ಅಡಗಿದ ಆಪ್ಗಳು ಮತ್ತು ಅವುಗಳ ಕಿಂಡಿಚೂಟಿಗಳು ಎಳೆಗೂಡಿಂದ ಮರೆಯಾಗಿವೆ</string>
     <string name="trust_apps_info_protected">ಸಂರಕ್ಷಿತ ಆಪ್ಗಳು ಏರುನೆಲೆಯಿಂದ ತೆರೆಯಲು ದೃಢೀಕರಣ ಅಗತ್ಯ</string>
+    <string name="wallpaper_motion_title">ವಾಲ್‌ಪೇಪರ್ ಚಲನೆ</string>
+    <string name="wallpaper_motion_summary">ಪುಟಗಳೊಂದಿಗೆ ವಾಲ್‌ಪೇಪರ್ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ ಮತ್ತು ಆ್ಯಪ್ ಡ್ರಾಯರ್ ಅಥವಾ ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯುವಾಗ ಜೂಮ್ ಔಟ್ ಮಾಡಿ</string>
 </resources>

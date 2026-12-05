@@ -16,4 +16,6 @@
 <resources>
     <string name="trust_apps_loading">Asali\u2026</string>
     <string name="trust_apps_help">Tallelt</string>
+    <string name="wallpaper_motion_title">Amussu n tugna n ugilal</string>
+    <string name="wallpaper_motion_summary">Sefsi tugna n ugilal akked yisebtar, tsemẓiḍ-tt mi ara teldiḍ tafeggagt n yisnasen neɣ iɣewwaren uzribin</string>
 </resources>

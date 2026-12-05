@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Trapéz-szerű</string>
     <string name="teardrop_shape_title">Könnycsepp</string>
     <string name="rounded_rect_shape_title">Kerekített téglalap</string>
+    <string name="wallpaper_motion_title">Háttérkép mozgása</string>
+    <string name="wallpaper_motion_summary">A háttérkép görgetése az oldalakkal, és kicsinyítése az alkalmazásfiók vagy a gyorsbeállítások megnyitásakor</string>
 </resources>

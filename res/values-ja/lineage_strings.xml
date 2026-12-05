@@ -39,4 +39,6 @@
     <string name="trust_apps_info_protected">保護アプリはランチャーから開くのに認証が必要です</string>
     <string name="pref_suggestions_title">おすすめ</string>
     <string name="pref_suggestions_summary">アプリドロワーとホーム画面のサジェスト</string>
+    <string name="wallpaper_motion_title">壁紙のモーション</string>
+    <string name="wallpaper_motion_summary">ページに合わせて壁紙をスクロールし、アプリドロワーやクイック設定を開いたときに縮小します</string>
 </resources>

@@ -35,4 +35,6 @@
     <string name="trust_apps_info_protected">Beschermde apps vereisen authenticatie om te starten vanuit de launcher</string>
     <string name="pref_suggestions_title">Suggesties</string>
     <string name="pref_suggestions_summary">Voor app drawer &amp; home screen suggesties</string>
+    <string name="wallpaper_motion_title">Achtergrondbeweging</string>
+    <string name="wallpaper_motion_summary">Achtergrond meescrollen met de pagina\'s en uitzoomen bij het openen van de app-lade of snelle instellingen</string>
 </resources>

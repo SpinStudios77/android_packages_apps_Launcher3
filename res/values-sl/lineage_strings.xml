@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">Zožen pravokotnik</string>
     <string name="teardrop_shape_title">Solza</string>
     <string name="rounded_rect_shape_title">Zaobljen pravokotnik</string>
+    <string name="wallpaper_motion_title">Premikanje ozadja</string>
+    <string name="wallpaper_motion_summary">Pomikaj ozadje s stranmi in ga pomanjšaj ob odpiranju predala aplikacij ali hitrih nastavitev</string>
 </resources>

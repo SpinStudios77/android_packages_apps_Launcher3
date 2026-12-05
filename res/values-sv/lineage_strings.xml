@@ -24,4 +24,6 @@
     <string name="trust_apps_help">Hjälp</string>
     <string name="pref_suggestions_title">Förslag</string>
     <string name="pref_suggestions_summary">För förslag på app- &amp; hemskärmen</string>
+    <string name="wallpaper_motion_title">Bakgrundsrörelse</string>
+    <string name="wallpaper_motion_summary">Rulla bakgrunden med sidorna och zooma ut när applådan eller snabbinställningarna öppnas</string>
 </resources>

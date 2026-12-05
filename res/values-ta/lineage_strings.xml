@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">குவிசெவ்வகம்</string>
     <string name="teardrop_shape_title">நீர்த்துளி</string>
     <string name="rounded_rect_shape_title">வளைசெவ்வகம்</string>
+    <string name="wallpaper_motion_title">வால்பேப்பர் இயக்கம்</string>
+    <string name="wallpaper_motion_summary">பக்கங்களுடன் வால்பேப்பரை உருட்டி, ஆப்ஸ் டிராயர் அல்லது விரைவு அமைப்புகளைத் திறக்கும்போது அதைச் சிறிதாக்கும்</string>
 </resources>

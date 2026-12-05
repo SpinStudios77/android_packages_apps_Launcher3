@@ -46,4 +46,6 @@
     <string name="tapered_rect_shape_title">מלבן מוצר</string>
     <string name="teardrop_shape_title">טיפה</string>
     <string name="rounded_rect_shape_title">מלבן מעוגל</string>
+    <string name="wallpaper_motion_title">תנועת טפט</string>
+    <string name="wallpaper_motion_summary">גלילת הטפט יחד עם הדפים והקטנתו בעת פתיחת מגירת האפליקציות או ההגדרות המהירות</string>
 </resources>

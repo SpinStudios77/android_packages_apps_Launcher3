@@ -22,4 +22,8 @@
 
     <!-- Allow rotation by default -->
     <bool name="config_allowRotation">false</bool>
+
+    <!-- Default of the "Wallpaper motion" switch (parallax and zoom), used until the user
+         changes it. Devices can overlay it to false. -->
+    <bool name="config_wallpaperMotionDefault">true</bool>
 </resources>
