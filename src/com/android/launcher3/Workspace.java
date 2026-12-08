@@ -139,7 +139,9 @@ import com.android.launcher3.util.LauncherBindableItemsContainer;
 import com.android.launcher3.util.MSDLPlayerWrapper;
 import com.android.launcher3.util.OverlayEdgeEffect;
 import com.android.launcher3.util.RunnableList;
+import com.android.launcher3.util.DisplayController;
 import com.android.launcher3.util.Thunk;
+import com.android.launcher3.util.WallpaperMotion;
 import com.android.launcher3.util.WallpaperOffsetInterpolator;
 import com.android.launcher3.widget.LauncherAppWidgetHostView;
 import com.android.launcher3.widget.NavigableAppWidgetHostView;
@@ -1422,11 +1424,29 @@ public class Workspace<T extends View & PageIndicator> extends PagedView<T>
         mLauncher.updatePaginationArrowAlphas();
     }
 
+    /** Re-applies the wallpaper size when the "Wallpaper motion" switch changes. */
+    private final Runnable mWallpaperMotionListener = this::setWallpaperDimension;
+
+    /**
+     * @brief Suggests the wallpaper size to WallpaperManager on a background thread.
+     * With wallpaper motion on, the wallpaper is made wider than the screen for parallax.
+     * With it off, it is the size of the screen (portrait), so the image isn't stretched to
+     * two screens wide and shown zoomed in.
+     * @return nothing.
+     */
     protected void setWallpaperDimension() {
         Executors.THREAD_POOL_EXECUTOR.execute(new Runnable() {
             @Override
             public void run() {
-                final Point size = LauncherAppState.getIDP(getContext()).defaultWallpaperSize;
+                final Point size;
+                if (WallpaperMotion.isEnabled(getContext())) {
+                    size = LauncherAppState.getIDP(getContext()).defaultWallpaperSize;
+                } else {
+                    final Point screen = DisplayController.INSTANCE.get(getContext())
+                            .getInfo().currentSize;
+                    size = new Point(Math.min(screen.x, screen.y),
+                            Math.max(screen.x, screen.y));
+                }
                 if (size.x != mWallpaperManager.getDesiredMinimumWidth()
                         || size.y != mWallpaperManager.getDesiredMinimumHeight()) {
                     mWallpaperManager.suggestDesiredDimensions(size.x, size.y);
@@ -1499,12 +1519,14 @@ public class Workspace<T extends View & PageIndicator> extends PagedView<T>
         mWallpaperOffset.setWindowToken(getWindowToken());
         computeScroll();
         mLauncher.getStateManager().addStateListener(mAccessibilityDropListener);
+        WallpaperMotion.addListener(mWallpaperMotionListener);
     }
 
     protected void onDetachedFromWindow() {
         super.onDetachedFromWindow();
         mWallpaperOffset.setWindowToken(null);
         mLauncher.getStateManager().removeStateListener(mAccessibilityDropListener);
+        WallpaperMotion.removeListener(mWallpaperMotionListener);
     }
 
     @Override
