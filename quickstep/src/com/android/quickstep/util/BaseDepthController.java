@@ -204,8 +204,12 @@ public class BaseDepthController {
         float depth = mDepth;
         IBinder windowToken = mLauncher.getRootView().getWindowToken();
         if (windowToken != null) {
+            // The window manager draws the wallpaper at lerp(1.0, config_wallpaperMaxScale (1.10),
+            // 1 - zoomOut), using the largest zoom-out any window requests. With wallpaper motion
+            // off, request a full zoom-out so the wallpaper stays at its real size instead of being
+            // pinned at the enlarged 1.10 scale it normally zooms out from.
             mWallpaperManager.setWallpaperZoomOut(windowToken,
-                    WallpaperMotion.isEnabled(mLauncher) ? depth : 0f);
+                    WallpaperMotion.isEnabled(mLauncher) ? depth : 1f);
         }
 
         if (!BlurUtils.supportsBlursOnWindows()) {
