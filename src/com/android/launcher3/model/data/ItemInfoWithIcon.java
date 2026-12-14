@@ -338,11 +338,16 @@ public abstract class ItemInfoWithIcon extends ItemInfo {
 
     /**
      * Returns true if the current BitmapInfo can support cropping to custom icon shapes.
+     *
+     * <p>Not tied to {@code FLAG_THEMED}: that flag only says whether this view may use themed
+     * (monochrome) icons. The app drawer leaves it off unless "themed icons in app drawer" is on,
+     * so requiring it kept drawer icons in the system shape instead of the chosen icon shape.
+     *
+     * @param creationFlags the drawable creation flags (unused, kept for overriding classes)
+     * @return true when icon shapes are enabled and the icon is full bleed
      */
     public boolean supportsCustomShapes(@DrawableCreationFlags int creationFlags) {
-        return Flags.enableLauncherIconShapes()
-                && (creationFlags & FLAG_THEMED) != 0
-                && bitmap.isFullBleed();
+        return Flags.enableLauncherIconShapes() && bitmap.isFullBleed();
     }
 
     /**
